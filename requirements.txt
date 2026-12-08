@@ -1,0 +1,6 @@
+torch==2.8.0
+torchvision==0.23.0
+numpy>=1.24,<2
+av>=12
+matplotlib>=3.7,<4
+mediapipe==0.10.21
